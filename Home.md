@@ -1,4 +1,4 @@
-Selenium用スクリプトです。
+Webテストツール　Selenium用スクリプトです。
 
 Selenium IDE
 Selenium RC
